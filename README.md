@@ -10,11 +10,18 @@ ClashMeta for Android **2.11.35.Meta（arm64-v8a）** 的下载镜像。APK 与�
 https://github.com/Tinzlu/clashmeta-dl/releases/latest
 ```
 
-国内加速：把上面 release 资产的完整 URL 拼到镜像前缀后面即可，例如
+国内加速（2026-12-03 实测，把 release 资产 URL 拼在镜像前缀后）：
 
-```
-https://ghproxy.net/https://github.com/Tinzlu/clashmeta-dl/releases/download/v2.11.35-meta/ClashMeta.zip
-```
+| 成品链接 | 分块实测 | 字节校验 |
+|---|---|---|
+| `https://ghproxy.imciel.com/https://github.com/Tinzlu/clashmeta-dl/releases/download/v2.11.35-meta/ClashMeta.zip` | 0.52 MB/s | ✅ 一致 |
+| `https://gh-proxy.com/https://github.com/.../ClashMeta.zip` | 0.22–0.50 MB/s | ✅ 一致 |
+| `https://gh-proxy.org/https://github.com/.../ClashMeta.zip` | 0.33 MB/s | ✅ 一致 |
+| `https://hk.gh-proxy.com/https://github.com/.../ClashMeta.zip` | 0.20 MB/s | ✅ 一致 |
+| `https://ghproxy.net/https://github.com/.../ClashMeta.zip` | 0.12 MB/s | ✅ 一致，偏慢 |
+
+已失效（实测 404 / 403 / 无响应）：`ghfast.top`、`ghproxy.cc`、`github.moeyy.xyz`、`gh.llkk.cc`、`gitdl.cn`、`ghp.ci`、`kkgithub.com`。
+分块速度是本机经代理测的，国内直连通常另有高低，按自己网络挑一个能跑满的即可；46.7 MB 在 0.5 MB/s 下约 90 秒。
 
 ## 文件
 
